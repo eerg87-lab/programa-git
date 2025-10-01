@@ -1,0 +1,188 @@
+/* Paleta de colores */
+:root {
+  --color-negro: #030303;
+  --color-marron-oscuro: #372f1b;
+  --color-verde-oscuro: #6c5c33;
+  --color-verde-medio: #a1884b;
+  --color-beige-oscuro: #d6b564;
+  --color-dorado: #e0c78a;
+  --color-beige: #eadab1;
+  --color-hueso: #f4ecd8;
+  --color-blanco: #ffffff;
+
+  --fuente-texto: 'Mulish', sans-serif;
+  --fuente-titulo: 'Bona Nova SC', serif;
+}
+
+/* General */
+body {
+  font-family: var(--fuente-texto);
+  background-color: var(--color-hueso);
+  color: var(--color-negro);
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--fuente-titulo);
+  color: var(--color-marron-oscuro);
+  margin-bottom: 10px;
+}
+
+p {
+  font-family: var(--fuente-texto);
+  color: var(--color-verde-oscuro);
+  font-size: 1rem;
+}
+
+/* Navbar */
+header {
+  background-color: var(--color-marron-oscuro);
+  padding: 10px 20px;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav .logo {
+  font-family: var(--fuente-titulo);
+  font-size: 1.8rem;
+  color: var(--color-blanco);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: var(--color-blanco);
+  font-weight: 600;
+}
+
+.btn {
+  background-color: var(--color-verde-medio);
+  color: var(--color-blanco);
+  padding: 8px 15px;
+  border-radius: 5px;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--color-dorado);
+  color: var(--color-negro);
+}
+
+/* Hero con carrusel */
+.hero {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-hueso); /* color de fondo por si no cargan imágenes */
+}
+
+.carousel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.6s ease-in-out;
+  width: 100%;
+  height: 100%;
+}
+
+.slide {
+  min-width: 100%;
+  height: 100%;
+}
+
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 2rem;
+  color: #fff;
+  background: rgba(0,0,0,0.5);
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+  z-index: 10;
+  border-radius: 50%;
+}
+
+.carousel-btn.prev {
+  left: 20px;
+}
+
+.carousel-btn.next {
+  right: 20px;
+}
+
+.hero-text {
+  position: absolute;
+  text-align: center;
+  color: #fff;
+  z-index: 20;
+  font-family: "Bona Nova SC", serif;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+}
+
+.hero-text p {
+  font-family: "Mulish", sans-serif;
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+
+/* Secciones */
+section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: var(--color-blanco);
+  border: 1px solid var(--color-beige);
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: var(--color-negro);
+  color: var(--color-blanco);
+  padding: 20px;
+  text-align: center;
+}
